@@ -9,4 +9,3 @@ test('Add product to cart', async({page, loggedInUser}) => {
     console.log('adding product to cart...');
     console.log("product added to cart..");
 })
-
