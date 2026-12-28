@@ -3,7 +3,7 @@ import dotenv from 'dotenv';
 dotenv.config()
 
 // helper function
-export async function executeQuery(sql: string, params?: any[] ): Promise<any> {
+export async function executeQuery(sql: string, params: any[] ): Promise<any> {
   const connection = await mysql.createConnection({
     host: process.env.DB_HOST,
     user: process.env.DB_USER,
@@ -17,7 +17,9 @@ export async function executeQuery(sql: string, params?: any[] ): Promise<any> {
 }
 
 
-// async function executeQuery2(sql:string, params:any[] = []):Promise<any>{
+
+
+// export async function executeQuery2(sql:string, params:any[] = []):Promise<any>{
 //     const pool = mysql.createPool({
 //         host: process.env.DB_HOST,
 //         user: process.env.DB_USER,

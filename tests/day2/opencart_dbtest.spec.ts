@@ -77,6 +77,7 @@ test('Customer Registration and Database validation', async({page, browser}) => 
     await expect(customerRow).toContainText(customer.status);
 
     // Database validation
+    // mysql -h 127.0.0.1 -P 3306 -u root -p
     const sql = 'SELECT firstname,lastname,email,status,date_added FROM oc_customer WHERE email = ?';
     const dbResult = await executeQuery(sql, [customer.email] as any[]);
 
